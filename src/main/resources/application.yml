@@ -22,6 +22,7 @@ server:
         http-only: true
         secure: ${APP_COOKIE_SECURE:false}
         same-site: lax
+  port: ${PORT:8080}
 management:
   endpoints:
     web:
